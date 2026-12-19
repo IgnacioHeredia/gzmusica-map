@@ -6,8 +6,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.025405130826483",
-                    "42.18487742137556"
+                    "-8.026064195701094",
+                    "42.184707578025"
                 ]
             },
             "properties": {
@@ -15,7 +15,6 @@
                 "location": "Ramirás, Ourense e Celanova",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31644/-/21-festival-internacional-rebulir.html",
                 "dates": [
-                    "2026-12-18",
                     "2026-12-19",
                     "2026-12-20"
                 ]
@@ -26,8 +25,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.873827105467768",
-                    "41.90180408813873"
+                    "-8.87386649188609",
+                    "41.902456093622156"
                 ]
             },
             "properties": {
@@ -35,9 +34,6 @@
                 "location": "A Guarda",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31769/-/apalpador-fest-xiv.html",
                 "dates": [
-                    "2026-12-18",
-                    "2026-12-18",
-                    "2026-12-19",
                     "2026-12-19",
                     "2026-12-26",
                     "2026-12-26"
@@ -49,8 +45,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.779043453990083",
-                    "42.26642800317491"
+                    "-8.779359837152274",
+                    "42.26588678122974"
                 ]
             },
             "properties": {
@@ -58,7 +54,6 @@
                 "location": "Cangas",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31674/-/nadal-cangas-2026.html",
                 "dates": [
-                    "2026-12-18",
                     "2026-12-19",
                     "2026-12-20",
                     "2026-12-21",
@@ -80,8 +75,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.543944242424734",
-                    "42.88217133115103"
+                    "-8.54463214922423",
+                    "42.88046313624251"
                 ]
             },
             "properties": {
@@ -89,7 +84,6 @@
                 "location": "Santiago de Compostela",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31767/-/xv-mercado-da-estrela.html",
                 "dates": [
-                    "2026-12-18",
                     "2026-12-19",
                     "2026-12-20"
                 ]
@@ -100,16 +94,17 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.76506732222271",
-                    "42.595764553350286"
+                    "-8.886211210408451",
+                    "42.7855128997475"
                 ]
             },
             "properties": {
-                "name": "Cantos de Nadal no Piñeiriño",
-                "location": "Vilagarcía de Arousa",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31771/-/cantos-de-nadal-no-pineirino.html",
+                "name": "É Nadal en Noia",
+                "location": "Noia",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31785/-/e-nadal-en-noia.html",
                 "dates": [
-                    "2026-12-18"
+                    "2026-12-19",
+                    "2026-12-20"
                 ]
             }
         },
@@ -118,261 +113,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.724154425394346",
-                    "42.239329213500746"
-                ]
-            },
-            "properties": {
-                "name": "Foliada na Revolta",
-                "location": "Vigo",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31772/-/foliada-na-revolta.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.160579466579126",
-                    "43.474381161931916"
-                ]
-            },
-            "properties": {
-                "name": "Cantos de Taberna Son de Cantos",
-                "location": "Fene",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31752/-/cantos-de-taberna-son-de-cantos.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.641260380666251",
-                    "42.43261277980018"
-                ]
-            },
-            "properties": {
-                "name": "VII Gala de Cantos de Taberna",
-                "location": "Pontevedra",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31755/-/vii-gala-de-cantos-de-taberna.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.557347583081539",
-                    "42.103529455453334"
-                ]
-            },
-            "properties": {
-                "name": "Festival de Nadal 2026",
-                "location": "Salceda de Caselas",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31747/-/festival-de-nadal-2026.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-7.554947163908261",
-                    "43.01381082611306"
-                ]
-            },
-            "properties": {
-                "name": "A Última Foliada",
-                "location": "Lugo",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31748/-/a-ultima-foliada.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.395219803426693",
-                    "43.371333484931"
-                ]
-            },
-            "properties": {
-                "name": "Ailá",
-                "location": "A Coruña",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31704/-/aila.html",
-                "dates": [
-                    "2026-12-18",
-                    "2026-12-27"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-7.8673866101203505",
-                    "42.344455242903905"
-                ]
-            },
-            "properties": {
-                "name": "Five Pipers",
-                "location": "Ourense",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31719/-/five-pipers.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.779454570773787",
-                    "42.26666041904632"
-                ]
-            },
-            "properties": {
-                "name": "Michi Concerto",
-                "location": "Cangas",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31700/-/michi-concerto.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.724310468086815",
-                    "42.239634805253154"
-                ]
-            },
-            "properties": {
-                "name": "Chosco",
-                "location": "Vigo",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31695/-/chosco.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.722822537565188",
-                    "42.238647761546034"
-                ]
-            },
-            "properties": {
-                "name": "Lumedoloop",
-                "location": "Vigo",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31757/-/lumedoloop.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-7.556537331446614",
-                    "43.01283898419528"
-                ]
-            },
-            "properties": {
-                "name": "Arrhytmia",
-                "location": "Lugo",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31760/-/arrhytmia.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-7.578806405801231",
-                    "43.67874786437021"
-                ]
-            },
-            "properties": {
-                "name": "Monoulious DOP + 9louro",
-                "location": "Celeiro (Viveiro)",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31758/-/monoulious-dop-9louro.html",
-                "dates": [
-                    "2026-12-18"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.01316682853119",
-                    "42.916383083138946"
-                ]
-            },
-            "properties": {
-                "name": "Brassica Rapa",
-                "location": "Melide",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31235/-/brassica-rapa.html",
-                "dates": [
-                    "2026-12-19"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-3.702966140768322",
-                    "40.41835001230697"
-                ]
-            },
-            "properties": {
-                "name": "Lóstregos + Drengskapur + Innominatam",
-                "location": "Madrid (España)",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31343/-/lostregos-drengskapur-innominatam.html",
-                "dates": [
-                    "2026-12-19"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-7.351980574929776",
-                    "42.276895412487285"
+                    "-7.352779038125253",
+                    "42.278712229314415"
                 ]
             },
             "properties": {
@@ -389,8 +131,44 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.765315321401268",
-                    "42.596223794826706"
+                    "-8.547873968403158",
+                    "42.75300439057372"
+                ]
+            },
+            "properties": {
+                "name": "Nadal de Couso",
+                "location": "Couso (A Estrada)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31791/-/nadal-de-couso.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.422086088542935",
+                    "42.774472263920856"
+                ]
+            },
+            "properties": {
+                "name": "Barbitúricos + Kondusión Kolérika + Osospinoso + Unamoto + Atol + Meu Cariño + Komando Mindungui",
+                "location": "Santa Cruz de Ribadulla (Vedra)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31794/-/barbituricos-kondusion-kolerika-osospinoso-unamoto-atol-meu-carino-komando-mindungui.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.766825509939268",
+                    "42.59672883977572"
                 ]
             },
             "properties": {
@@ -407,8 +185,27 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.766478702527456",
-                    "42.59608824812659"
+                    "-8.723683504432591",
+                    "42.23922414411704"
+                ]
+            },
+            "properties": {
+                "name": "Paco Nogueiras",
+                "location": "Vigo",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31788/-/paco-nogueiras.html",
+                "dates": [
+                    "2026-12-19",
+                    "2026-12-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.765678107311363",
+                    "42.595667215913146"
                 ]
             },
             "properties": {
@@ -426,8 +223,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.395613683104415",
-                    "43.37288714171985"
+                    "-8.543952570758632",
+                    "42.881537173747965"
+                ]
+            },
+            "properties": {
+                "name": "Voces na Rúa",
+                "location": "Santiago de Compostela",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31787/-/voces-na-rua.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.39513604009222",
+                    "43.37179018414089"
                 ]
             },
             "properties": {
@@ -444,8 +259,62 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-7.907710134223324",
-                    "42.778381017558004"
+                    "-8.641366528899493",
+                    "42.60480904920243"
+                ]
+            },
+            "properties": {
+                "name": "Fanfarria Furuxa",
+                "location": "Caldas de Reis",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31793/-/fanfarria-furuxa.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.300418668110561",
+                    "42.53470969698299"
+                ]
+            },
+            "properties": {
+                "name": "Festival de Nadal",
+                "location": "Soutelo de Montes, A Madanela de Montes (Forcarei)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31778/-/festival-de-nadal.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.652216531980715",
+                    "42.09812717975919"
+                ]
+            },
+            "properties": {
+                "name": "Festival de Nadal de Ribadelouro",
+                "location": "Ribadelouro (Tui)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31780/-/festival-de-nadal-de-ribadelouro.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.908120622758465",
+                    "42.77980845863812"
                 ]
             },
             "properties": {
@@ -462,8 +331,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-7.6501954344574665",
-                    "42.27102417663127"
+                    "-8.44760707108892",
+                    "42.36975524756108"
+                ]
+            },
+            "properties": {
+                "name": "Serán de Forzáns",
+                "location": "Forzáns (Ponte Caldelas)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31779/-/seran-de-forzans.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.650089750860215",
+                    "42.271497679228254"
                 ]
             },
             "properties": {
@@ -480,8 +367,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.655424483369321",
-                    "42.582196262411955"
+                    "-8.395029677627706",
+                    "43.37367894198755"
+                ]
+            },
+            "properties": {
+                "name": "Urko + Propicios Días",
+                "location": "Unquera, Cantabria (España)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31784/-/urko-propicios-dias.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.654818444803658",
+                    "42.58189622237522"
                 ]
             },
             "properties": {
@@ -500,8 +405,44 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.54552682785027",
-                    "42.882210693110615"
+                    "-8.394444526334476",
+                    "43.37225052143766"
+                ]
+            },
+            "properties": {
+                "name": "Acordeireta",
+                "location": "A Coruña",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31774/-/acordeireta.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.785740746668388",
+                    "42.32809886545844"
+                ]
+            },
+            "properties": {
+                "name": "Festival de Nadal de Bueu",
+                "location": "Bueu",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31790/-/festival-de-nadal-de-bueu.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.544484802215468",
+                    "42.88230814648294"
                 ]
             },
             "properties": {
@@ -518,8 +459,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.231211777824553",
-                    "43.48547930549743"
+                    "-8.231975612529261",
+                    "43.48597437460105"
                 ]
             },
             "properties": {
@@ -536,8 +477,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.884832452287341",
-                    "42.64755478242011"
+                    "-3.7030697951948084",
+                    "40.417667774624654"
+                ]
+            },
+            "properties": {
+                "name": "Lóstregos + Drengskapur + Innominatam",
+                "location": "Madrid (España)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31343/-/lostregos-drengskapur-innominatam.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.884777373493463",
+                    "42.64736795757471"
                 ]
             },
             "properties": {
@@ -557,8 +516,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.722821448090011",
-                    "42.23828114096458"
+                    "-8.723281231949597",
+                    "42.23907941211424"
                 ]
             },
             "properties": {
@@ -575,8 +534,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-7.794100020731245",
-                    "42.089055431003764"
+                    "-7.7935459921267665",
+                    "42.08825192287258"
                 ]
             },
             "properties": {
@@ -593,8 +552,62 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.635511921006518",
-                    "42.211445093689484"
+                    "-8.011989557195673",
+                    "42.91492410162169"
+                ]
+            },
+            "properties": {
+                "name": "Brassica Rapa",
+                "location": "Melide",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31235/-/brassica-rapa.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.965824330881567",
+                    "43.1623898088571"
+                ]
+            },
+            "properties": {
+                "name": "Dani Barreiro & Friends",
+                "location": "Baio (zas)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31776/-/dani-barreiro-friends.html",
+                "dates": [
+                    "2026-12-19"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.865483852640434",
+                    "42.34382330244156"
+                ]
+            },
+            "properties": {
+                "name": "VII AchegaSons",
+                "location": "Ourense",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31781/-/vii-achegasons.html",
+                "dates": [
+                    "2026-12-20"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.634337321749877",
+                    "42.20980209644187"
                 ]
             },
             "properties": {
@@ -611,8 +624,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.138861826822662",
-                    "42.2572712487967"
+                    "-7.555733073869908",
+                    "43.01247378209502"
+                ]
+            },
+            "properties": {
+                "name": "Benvida ao Apalpador",
+                "location": "Lugo",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31789/-/benvida-ao-apalpador.html",
+                "dates": [
+                    "2026-12-20"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.140031145027251",
+                    "42.25787605590395"
                 ]
             },
             "properties": {
@@ -629,8 +660,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.139210949864871",
-                    "43.55100730659906"
+                    "-8.139665753141061",
+                    "43.55225811908016"
                 ]
             },
             "properties": {
@@ -647,8 +678,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-7.7930178727648896",
-                    "42.08769502168942"
+                    "-7.794029767695404",
+                    "42.08843071367497"
                 ]
             },
             "properties": {
@@ -665,8 +696,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.779076602661961",
-                    "42.264981020246914"
+                    "-8.545544458005278",
+                    "42.881342829605856"
+                ]
+            },
+            "properties": {
+                "name": "Sumrrá",
+                "location": "Santiago de Compostela",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31773/-/sumrra.html",
+                "dates": [
+                    "2026-12-20"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.77903563450025",
+                    "42.264739571278014"
                 ]
             },
             "properties": {
@@ -683,8 +732,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.735160688971662",
-                    "42.28186957429668"
+                    "-8.73435609745875",
+                    "42.28219398667225"
                 ]
             },
             "properties": {
@@ -701,8 +750,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.724138497106747",
-                    "42.23842577707217"
+                    "-8.722865993970556",
+                    "42.23780706279665"
                 ]
             },
             "properties": {
@@ -720,8 +769,27 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-7.86706462552233",
-                    "42.3450616747954"
+                    "-8.496393977796082",
+                    "42.810352578367755"
+                ]
+            },
+            "properties": {
+                "name": "Ailá",
+                "location": "Sales (Vedra)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31777/-/aila.html",
+                "dates": [
+                    "2026-12-23",
+                    "2026-12-27"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.86696163780571",
+                    "42.344691839282724"
                 ]
             },
             "properties": {
@@ -738,8 +806,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.443230750080126",
-                    "42.83378974774047"
+                    "-8.442389266961335",
+                    "42.83452114258881"
                 ]
             },
             "properties": {
@@ -756,8 +824,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.394837803601304",
-                    "43.37214773163242"
+                    "-8.395380797894187",
+                    "43.37288828777063"
                 ]
             },
             "properties": {
@@ -774,8 +842,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-7.726932486658932",
-                    "43.633982332578206"
+                    "-7.7265103097333325",
+                    "43.63518176145345"
                 ]
             },
             "properties": {
@@ -792,8 +860,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.544716406231062",
-                    "42.88107853239816"
+                    "-8.545501486748988",
+                    "42.881745176179656"
                 ]
             },
             "properties": {
@@ -810,8 +878,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-7.866875998792229",
-                    "42.3454798374472"
+                    "-7.866565557050158",
+                    "42.344333136340786"
                 ]
             },
             "properties": {
@@ -828,8 +896,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.619116153223574",
-                    "42.16364060459667"
+                    "-8.88649864376034",
+                    "42.786251147814596"
+                ]
+            },
+            "properties": {
+                "name": "Zorzavella",
+                "location": "Noia",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31786/-/zorzavella.html",
+                "dates": [
+                    "2026-12-26"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.618654069965466",
+                    "42.162919448504816"
                 ]
             },
             "properties": {
@@ -846,8 +932,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.231394963399554",
-                    "43.486531767639015"
+                    "-8.231700937748936",
+                    "43.48574997878272"
                 ]
             },
             "properties": {
@@ -864,8 +950,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-9.017482054104317",
-                    "42.57424871774577"
+                    "-9.018855878953506",
+                    "42.575002811579864"
                 ]
             },
             "properties": {
@@ -882,8 +968,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-9.149516334144224",
-                    "43.14724870376701"
+                    "-9.149854352310722",
+                    "43.1469583425532"
                 ]
             },
             "properties": {
@@ -900,26 +986,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.734171021073603",
-                    "42.28275025412375"
-                ]
-            },
-            "properties": {
-                "name": "Paco Nogueiras",
-                "location": "Moaña",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31533/-/paco-nogueiras.html",
-                "dates": [
-                    "2026-12-30"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.817121831700524",
-                    "42.64896753413049"
+                    "-8.816816581090105",
+                    "42.649798313973385"
                 ]
             },
             "properties": {
