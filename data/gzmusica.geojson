@@ -6,8 +6,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.777793654604878",
-                    "42.26621321025983"
+                    "-8.765346095348136",
+                    "42.59594853039303"
+                ]
+            },
+            "properties": {
+                "name": "Aldea de Nadal",
+                "location": "Vilagarcía de Arousa",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31830/-/aldea-de-nadal.html",
+                "dates": [
+                    "2026-12-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.77812860787527",
+                    "42.265338674320276"
                 ]
             },
             "properties": {
@@ -15,7 +33,6 @@
                 "location": "Cangas",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31674/-/nadal-cangas-2026.html",
                 "dates": [
-                    "2026-12-29",
                     "2026-12-30",
                     "2026-12-31"
                 ]
@@ -26,16 +43,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-9.148127082588614",
-                    "43.14649412490332"
+                    "-8.968290169115498",
+                    "42.58647340144636"
                 ]
             },
             "properties": {
-                "name": "Foliadas na Coruña",
-                "location": "A Grela, As Viñas (A Coruña)",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31743/-/foliadas-na-coruna.html",
+                "name": "Pakolas",
+                "location": "Palmeira  (Ribeira)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31822/-/pakolas.html",
                 "dates": [
-                    "2026-12-29"
+                    "2026-12-30"
                 ]
             }
         },
@@ -44,8 +61,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.734819090872392",
-                    "42.28270930551299"
+                    "-8.734974326215845",
+                    "42.28358500609378"
                 ]
             },
             "properties": {
@@ -62,14 +79,122 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.815940976330268",
-                    "42.64910696371909"
+                    "-7.555498732641434",
+                    "43.01322534861541"
+                ]
+            },
+            "properties": {
+                "name": "Acordeireta",
+                "location": "Lugo",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31836/-/acordeireta.html",
+                "dates": [
+                    "2026-12-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.544688211910602",
+                    "42.88060758081505"
+                ]
+            },
+            "properties": {
+                "name": "Ialma",
+                "location": "Santiago de Compostela",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31827/-/ialma.html",
+                "dates": [
+                    "2026-12-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.778673123775247",
+                    "42.266229701489145"
+                ]
+            },
+            "properties": {
+                "name": "Foliada no Adro",
+                "location": "Cangas",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31826/-/foliada-no-adro.html",
+                "dates": [
+                    "2026-12-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.866214996309951",
+                    "42.345432513791145"
+                ]
+            },
+            "properties": {
+                "name": "Tesouro + The Teta´s Van + Los Camachuelos",
+                "location": "Ourense",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31828/-/tesouro-the-teta-s-van-los-camachuelos.html",
+                "dates": [
+                    "2026-12-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.60850057104696",
+                    "42.28486403766132"
+                ]
+            },
+            "properties": {
+                "name": "Uxía Lambona e A Banda Molona",
+                "location": "Redondela",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31832/-/uxia-lambona-e-a-banda-molona.html",
+                "dates": [
+                    "2026-12-31"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.815477804372174",
+                    "42.6494266959485"
                 ]
             },
             "properties": {
                 "name": "Finde Ano Rianxo",
                 "location": "Rianxo",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31580/-/finde-ano-rianxo.html",
+                "dates": [
+                    "2026-12-31"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.992013597325554",
+                    "42.68703909803766"
+                ]
+            },
+            "properties": {
+                "name": "Mekanika Rolling Band",
+                "location": "O Porto do Son",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31834/-/mekanika-rolling-band.html",
                 "dates": [
                     "2026-12-31"
                 ]
