@@ -155,8 +155,9 @@ def download_events():
 
             # Date string to datetime object
             date = date.replace("Xun", "Xuñ")  # we have to manually path the webpage date because it returns "Xun" instead of "Xuñ"
-            datef = datetime.datetime.strptime(date, "%d%b").date()
-            datef = datef.replace(year=dstart.year)
+            datef = datetime.datetime.strptime(f"{date} {dstart.year}", "%d%b %Y").date()
+            if dstart.month == 12 and datef.month == 1:
+                datef = datef.replace(year=dstart.year + 1)
             date = datef.strftime('%Y-%m-%d')
 
             # Do not process past days or days above 30+ limit
