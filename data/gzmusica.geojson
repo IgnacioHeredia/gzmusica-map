@@ -6,26 +6,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.765346095348136",
-                    "42.59594853039303"
-                ]
-            },
-            "properties": {
-                "name": "Aldea de Nadal",
-                "location": "Vilagarcía de Arousa",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31830/-/aldea-de-nadal.html",
-                "dates": [
-                    "2026-12-30"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.77812860787527",
-                    "42.265338674320276"
+                    "-8.77809835025644",
+                    "42.2660422268214"
                 ]
             },
             "properties": {
@@ -33,7 +15,6 @@
                 "location": "Cangas",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31674/-/nadal-cangas-2026.html",
                 "dates": [
-                    "2026-12-30",
                     "2026-12-31"
                 ]
             }
@@ -43,116 +24,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.968290169115498",
-                    "42.58647340144636"
-                ]
-            },
-            "properties": {
-                "name": "Pakolas",
-                "location": "Palmeira  (Ribeira)",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31822/-/pakolas.html",
-                "dates": [
-                    "2026-12-30"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.734974326215845",
-                    "42.28358500609378"
-                ]
-            },
-            "properties": {
-                "name": "Paco Nogueiras",
-                "location": "Moaña",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31533/-/paco-nogueiras.html",
-                "dates": [
-                    "2026-12-30"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-7.555498732641434",
-                    "43.01322534861541"
-                ]
-            },
-            "properties": {
-                "name": "Acordeireta",
-                "location": "Lugo",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31836/-/acordeireta.html",
-                "dates": [
-                    "2026-12-30"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.544688211910602",
-                    "42.88060758081505"
-                ]
-            },
-            "properties": {
-                "name": "Ialma",
-                "location": "Santiago de Compostela",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31827/-/ialma.html",
-                "dates": [
-                    "2026-12-30"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.778673123775247",
-                    "42.266229701489145"
-                ]
-            },
-            "properties": {
-                "name": "Foliada no Adro",
-                "location": "Cangas",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31826/-/foliada-no-adro.html",
-                "dates": [
-                    "2026-12-30"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-7.866214996309951",
-                    "42.345432513791145"
-                ]
-            },
-            "properties": {
-                "name": "Tesouro + The Teta´s Van + Los Camachuelos",
-                "location": "Ourense",
-                "link": "https://www.gzmusica.com/axenda/eventdetail/31828/-/tesouro-the-teta-s-van-los-camachuelos.html",
-                "dates": [
-                    "2026-12-30"
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    "-8.60850057104696",
-                    "42.28486403766132"
+                    "-8.6080760258371",
+                    "42.28551309748983"
                 ]
             },
             "properties": {
@@ -169,8 +42,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.815477804372174",
-                    "42.6494266959485"
+                    "-8.81700384360679",
+                    "42.64961870921433"
                 ]
             },
             "properties": {
@@ -187,8 +60,26 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.992013597325554",
-                    "42.68703909803766"
+                    "-8.544674458044804",
+                    "42.880708275969106"
+                ]
+            },
+            "properties": {
+                "name": "Fin de Ano na Casa das Crechas",
+                "location": "Santiago de Compostela",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31840/-/fin-de-ano-na-casa-das-crechas.html",
+                "dates": [
+                    "2026-12-31"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.9931583830694",
+                    "42.6883194116649"
                 ]
             },
             "properties": {
