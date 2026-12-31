@@ -10,6 +10,12 @@ This is the source code to generate a map of scheduled events from [Gzmusica](ht
 ```bash
 pip install -r requirements.txt
 ```
+The scripts also need the Galician locale to handle event dates. Without it they fail with `locale.Error: unsupported locale setting`. To install it on Ubuntu:
+```bash
+sudo apt install locales
+sudo locale-gen gl_ES.UTF-8
+```
+
 then run:
 ```bash
 python main.py
