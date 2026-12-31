@@ -6,8 +6,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.77809835025644",
-                    "42.2660422268214"
+                    "-8.778807210494977",
+                    "42.266416204125164"
                 ]
             },
             "properties": {
@@ -15,7 +15,12 @@
                 "location": "Cangas",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31674/-/nadal-cangas-2026.html",
                 "dates": [
-                    "2026-12-31"
+                    "2026-12-31",
+                    "2027-01-01",
+                    "2027-01-02",
+                    "2027-01-03",
+                    "2027-01-04",
+                    "2027-01-05"
                 ]
             }
         },
@@ -24,8 +29,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.6080760258371",
-                    "42.28551309748983"
+                    "-8.608360915364266",
+                    "42.28450359111838"
                 ]
             },
             "properties": {
@@ -33,7 +38,8 @@
                 "location": "Redondela",
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31832/-/uxia-lambona-e-a-banda-molona.html",
                 "dates": [
-                    "2026-12-31"
+                    "2026-12-31",
+                    "2027-01-04"
                 ]
             }
         },
@@ -42,8 +48,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.81700384360679",
-                    "42.64961870921433"
+                    "-8.816924559721961",
+                    "42.65080733046789"
                 ]
             },
             "properties": {
@@ -60,8 +66,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.544674458044804",
-                    "42.880708275969106"
+                    "-8.545097759477155",
+                    "42.88089264282109"
                 ]
             },
             "properties": {
@@ -78,8 +84,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    "-8.9931583830694",
-                    "42.6883194116649"
+                    "-8.993134333925436",
+                    "42.68740321349358"
                 ]
             },
             "properties": {
@@ -88,6 +94,424 @@
                 "link": "https://www.gzmusica.com/axenda/eventdetail/31834/-/mekanika-rolling-band.html",
                 "dates": [
                     "2026-12-31"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.765623898051308",
+                    "42.59523496911802"
+                ]
+            },
+            "properties": {
+                "name": "Aldea de Nadal",
+                "location": "Vilagarcía de Arousa",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31831/-/aldea-de-nadal.html",
+                "dates": [
+                    "2027-01-02",
+                    "2027-01-03",
+                    "2027-01-04",
+                    "2027-01-05"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.544606629571303",
+                    "42.8823721675863"
+                ]
+            },
+            "properties": {
+                "name": "Cantamos as Janeiras?",
+                "location": "Santiago de Compostela",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31839/-/cantamos-as-janeiras.html",
+                "dates": [
+                    "2027-01-02"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.125383889665548",
+                    "42.83254733809"
+                ]
+            },
+            "properties": {
+                "name": "Os da Taberna",
+                "location": "Brocos (Agolada)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31837/-/os-da-taberna.html",
+                "dates": [
+                    "2027-01-02"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.641295806681994",
+                    "42.43344536851256"
+                ]
+            },
+            "properties": {
+                "name": "Trépia na Giada",
+                "location": "Pontevedra",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31829/-/trepia-na-giada.html",
+                "dates": [
+                    "2027-01-03"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.64281069477564",
+                    "42.43388262153957"
+                ]
+            },
+            "properties": {
+                "name": "Pakolas",
+                "location": "Pontevedra",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31823/-/pakolas.html",
+                "dates": [
+                    "2027-01-03"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.544679713747344",
+                    "42.88136802646216"
+                ]
+            },
+            "properties": {
+                "name": "Foliada Aberta do Pichel",
+                "location": "Santiago de Compostela",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31527/-/foliada-aberta-do-pichel.html",
+                "dates": [
+                    "2027-01-05"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-3.7025697739628662",
+                    "40.41757521535406"
+                ]
+            },
+            "properties": {
+                "name": "Luar na Lubre",
+                "location": "Madrid (España)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31542/-/luar-na-lubre.html",
+                "dates": [
+                    "2027-01-07",
+                    "2027-01-08"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.79339742847726",
+                    "42.08789446790361"
+                ]
+            },
+            "properties": {
+                "name": "Xolda e Maravallada",
+                "location": "Vilar de Santos",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31815/-/xolda-e-maravallada.html",
+                "dates": [
+                    "2027-01-08"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.678761279139035",
+                    "42.197352602608035"
+                ]
+            },
+            "properties": {
+                "name": "V Serán Popular San Blas",
+                "location": "Bembrive (Vigo)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31825/-/v-seran-popular-san-blas.html",
+                "dates": [
+                    "2027-01-09"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.437631895077889",
+                    "42.70363486680912"
+                ]
+            },
+            "properties": {
+                "name": "Noites de Raíz",
+                "location": "Callobre (A Estrada)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31799/-/noites-de-raiz.html",
+                "dates": [
+                    "2027-01-09"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.395523532532039",
+                    "43.3721407353283"
+                ]
+            },
+            "properties": {
+                "name": "Sesión Vigo Corunhenta III",
+                "location": "A Coruña",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31824/-/sesion-vigo-corunhenta-iii.html",
+                "dates": [
+                    "2027-01-09"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.7937767688231245",
+                    "42.089074609518214"
+                ]
+            },
+            "properties": {
+                "name": "A Pedreira",
+                "location": "Vilar de Santos",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31816/-/a-pedreira.html",
+                "dates": [
+                    "2027-01-09"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.679019779228618",
+                    "42.19642904307835"
+                ]
+            },
+            "properties": {
+                "name": "Os de Sempre",
+                "location": "Bembrive (Vigo)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31844/-/os-de-sempre.html",
+                "dates": [
+                    "2027-01-09"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.394839207235464",
+                    "43.37138604843079"
+                ]
+            },
+            "properties": {
+                "name": "Cantometrics",
+                "location": "A Coruña",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31706/-/cantometrics.html",
+                "dates": [
+                    "2027-01-15"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.779251411923472",
+                    "42.265055895358195"
+                ]
+            },
+            "properties": {
+                "name": "Cen Tolos",
+                "location": "Cangas",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31610/-/cen-tolos.html",
+                "dates": [
+                    "2027-01-15"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.793771056266827",
+                    "42.08852106387641"
+                ]
+            },
+            "properties": {
+                "name": "Diego Castro e Os Impostores",
+                "location": "Vilar de Santos",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31817/-/diego-castro-e-os-impostores.html",
+                "dates": [
+                    "2027-01-15"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-5.661308973661234",
+                    "43.545524170629456"
+                ]
+            },
+            "properties": {
+                "name": "Musel + Matar Xente",
+                "location": "Xixón (Asturies)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31668/-/musel-matar-xente.html",
+                "dates": [
+                    "2027-01-22"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.5562501072230175",
+                    "43.013104534120984"
+                ]
+            },
+            "properties": {
+                "name": "Musel + Pablo y Los Ciervos Dorados",
+                "location": "Lugo",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31669/-/musel-pablo-y-los-ciervos-dorados.html",
+                "dates": [
+                    "2027-01-23"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.232294558248329",
+                    "43.486343313928934"
+                ]
+            },
+            "properties": {
+                "name": "Cantareiras Algarabía",
+                "location": "Ferrol",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31845/-/cantareiras-algarabia.html",
+                "dates": [
+                    "2027-01-24"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-7.577568763193351",
+                    "43.67716981023491"
+                ]
+            },
+            "properties": {
+                "name": "A Banda da Loba",
+                "location": "Celeiro (Viveiro)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31795/-/a-banda-da-loba.html",
+                "dates": [
+                    "2027-01-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.158654161983359",
+                    "42.929579826494695"
+                ]
+            },
+            "properties": {
+                "name": "Gran Verbena na Honra de Ana Kiro",
+                "location": "Arzúa",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31842/-/gran-verbena-na-honra-de-ana-kiro.html",
+                "dates": [
+                    "2027-01-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.650602219804261",
+                    "42.224996551871314"
+                ]
+            },
+            "properties": {
+                "name": "Serán O Fiadeiro!",
+                "location": "Cabral (Vigo)",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31750/-/seran-o-fiadeiro.html",
+                "dates": [
+                    "2027-01-30"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    "-8.171377810182838",
+                    "43.40805221246233"
+                ]
+            },
+            "properties": {
+                "name": "Pava + Estrogenuinas",
+                "location": "Pontedeume",
+                "link": "https://www.gzmusica.com/axenda/eventdetail/31696/-/pava-estrogenuinas.html",
+                "dates": [
+                    "2027-01-30"
                 ]
             }
         }
